@@ -4,7 +4,7 @@
 
 ## [먼저 Docker를 설치한다](https://docs.docker.com/)
 
-<img src="/Users/jaehyukshin/Desktop/dockerrunning.png" width="50%">
+<img src="http://cfile24.uf.tistory.com/image/991C1B4F5A4099923693BD" width="50%">
 
 설치하고 실행 중인 것을 확인
 
