@@ -56,7 +56,7 @@
 - [2018.02.12](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180212)
 - [2018.02.13](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180213)
 - [2018.02.14](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180214)
-- [2018.02.15](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180215)
+- [2018.02.15 개발 마무리 및 발표준비 시작](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180215)
 - [2018.02.16](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180216)
 - [2018.02.17](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180217)
 - [2018.02.18](https://github.com/ninetyfivejae/E-CallAssistant/wiki/20180212-20180218-Work-Summary#20180218)
