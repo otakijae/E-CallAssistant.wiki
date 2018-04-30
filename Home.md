@@ -133,5 +133,5 @@
 - [2018.04.30]()
 - [2018.05.01]()
 
-## [Travel Itinerary]()
+## [Travel Itinerary](https://github.com/ninetyfivejae/E-CallAssistant/wiki/TravelItinerary)
 
