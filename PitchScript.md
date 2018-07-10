@@ -82,6 +82,11 @@
   **The extracted word should be corrected with the appropriate word**. We used the Edit Distance Algorithm to determine the similarity of the two strings, making a list of error words and words with small edit distances. We tried to assign word lists into existing sentences one by one, and selected word with the highest Cosine Similarity average to correct sentences.
 
   ```
+  고친 대본인데 여기에 내용 좀 더 있음
+  Text that is converted from speech is not distinguished by a sentence. So we separated the sentence based on each part of speech and understood the exact meaning. We created a Word2Vec model by Skip-Gram algorithm, which determines the relevance between words depending on how close they are.  Then with the Word2Vec model we calculated the Cosine Similarity of words and extracted words that did not fit the context. We used Edit Distance Algorithm to correct inappropriate word. We made words list which has small edit distance results compared to the error word. And by assigning each word into existing sentences, we selected word with the highest Cosine Similarity value.
+  ```
+
+  ```
   음성을 인식하여 변환된 텍스트는 문장과 문장이 구분되지 않습니다.
   저희는 각 품사를 바탕으로 문장을 구분한 후 마침표를 찍어 정확한 의미 파악을 했습니다.
   또한, 다양한 카테고리의 뉴스기사로부터 뽑아낸 단어들을 WordEmbedding하여 Word2Vec 모델을 생성했습니다.

@@ -12,6 +12,54 @@
 - 필름 카메라
 
 
+## 입국심사
+
+- Getting ready for Immigration!
+
+  - 필요한 대회 일정표, 참가 내역, 호텔 바우처, 예약 확인증, 돌아오는 비행기표 등은 미리 캡쳐해서 핸드폰에 갖고 있기! 까다로운 질문 시 보여주며 증명할 수 있고, 와이파이 잘 안되므로 미리 미리 캡쳐해놓는 것이 용이!
+
+
+  - [filling out the custom paper](https://dongi0508.blog.me/221119243768)
+  - [미리 읽어보기, 유의사항!](https://m.post.naver.com/viewer/postView.nhn?volumeNo=15782412&memberNo=40848952&vType=VERTICAL)
+  - 중간에 한국말 섞지 않도록 늘 주의 (천천히 말하더라도 또박또박)
+
+- 아래의 질문에 대한 답 준비해서 수업시간에 연습해요! 입에 붙게 자연스러워 지도록! 
+
+  Q. Your passport please? / Please give me your passport. 
+  	ㄴ 처음 눈 마주치면 웃으면서 인사 나누기! (제일 먼저 smile :-))
+  Q. Where are you from?
+  	ㄴ Which flight did you take? 
+
+  Q. Why are you visiting United States? / What’s the purpose of visit?
+
+  Q. Are you willing to stay here and work later on? / Do you have any other purpose besides your trip? 		(일과 관련된 질문 매우 주의!)
+
+  Q. What’s your job? / What do you do? 
+  	ㄴWhere do you study?
+
+  Q. Where will you be staying?
+  	ㄴ Do you have the address? 
+  	ㄴ Do you have any relatives or families in United States? 
+  	(가족, 친척, 지인 질문 주의!)
+
+  Q. How long are you going to stay in United States? / How long is your visit? 
+  	ㄴ Where / Which States will you visit? 
+  	ㄴ What’s your plan for your trip? 
+  	ㄴ How long will you stay here? (입국 심사가 이루어지는 주에서)
+  	ㄴ Are you visiting alone or with somebody? 
+
+  Q. How much money are you bringing? / How much money do you have?
+  	ㄴ 000 dollars in cash and I have a credit card. (미화 $10,000 이상 반입은 금지!)
+
+  Q. Have you visited the United States before?
+  	ㄴ When was it? 
+
+  Q. 알아 들을 수 없는 / 어려운 / 이해못한 질문을 했을 땐 어떻게? 
+  당황말고, 다시 질문! 무조건 YES, YES하는 태도는 미국인으로서 이해하기 힘든 태도이고, 신뢰감을 주기 어려우니까 당당하게 다시 묻기! 
+  	I couldn’t catch it, can you please repeat that again?
+  	I didn’t get it, can you say that again? 
+  	What was that? (약간 친밀할 때)
+
 ## [지도](https://www.google.com/maps/d/edit?hl=ko&mid=106y399lC8P85l8x_v2Oh_4x0rr-rJefu&ll=49.36319966472216%2C-123.20841407279363&z=10)
 
 ## 달러 환전
