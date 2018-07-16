@@ -1,14 +1,14 @@
 # Travel Itinerary
 
-- 미여디 네이버 카페에서 정보 찾기
+- [미여디 네이버 카페에서 정보 찾기](https://cafe.naver.com/nyctourdesign)
 - 시애틀부터 뉴욕까지(인천 - 시애틀 - 벤쿠버 - LA - 라스베가스 - 뉴욕 - 인천)
 - 여행 날짜 딱 정해서, 마이크로소프트 측에 항공권 요청 완료
   - 비행기 일정으로 7/22 ~ 8/17 예정
-- 미국, 캐나다 여행자 비자 신청, ESTA
+  - 국내선 하나투어에서 발권완료
+- 미국 전자여행허가 ESTA 신청완료
 - 환전 돈 계산 / 유니폼 및 기념품 살 돈까지 계산
   LA 다저스 경기, 샌프란시스코 유니폼
-- 핸드폰 유심 or 로밍 알아보기
-- 자동차 국제면허
+- 핸드폰 유심 80800원 구매 완료
 - 필름 카메라
 
 
@@ -91,12 +91,12 @@ LA(4,5,6)2박3일 : US$230.91 / 2 = US$116
 
 ## 야구 경기
 
-- LA Dodgers 8/6 ~ 8/12 경기 중 하나 예매 해놓기
+- LA Dodgers 8/5 경기 예매 완료
 
 ## 버스
 
 - 일단
-  [Wanderu](https://www.wanderu.com/en-us/?%3Fnull=&cur=USD)
+  [Wanderu](https://www.wanderu.com/en-us/?%3Fnull=&cur=USD) 에서 종합적으로 예약 가능
 
 ## 비행기
 
@@ -112,33 +112,66 @@ LA(4,5,6)2박3일 : US$230.91 / 2 = US$116
 
 ### 시애틀
 
+- [시애틀 교통패스](https://www.visitseattle.kr/%EC%A7%80%EB%8F%84-%EC%97%AC%ED%96%89-%EC%95%88%EB%82%B4%EC%84%9C/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%9D%B4%EB%8F%99-%EC%88%98%EB%8B%A8/)
+
 - [워싱턴대학교에서 시애틀 그린톨토이즈까지 교통](https://goo.gl/maps/hjVtSASdMBn)
-  <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2787.5194228878604!2d-122.33764624296046!3d47.611742838955074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x549014f3b0a9dd63%3A0xdd3d4e8c4aff9f59!2sUniversity+of+Washington+Housing+%26+Food+Services%2C+Terry+Hall%2C+1035+NE+Campus+Pkwy%2C+Seattle%2C+WA+98105+%EB%AF%B8%EA%B5%AD!3m2!1d47.6556967!2d-122.3169961!4m5!1s0x54906ab2561e564b%3A0x12bc814dc283a1ab!2sGreen+Tortoise+Hostel+Seattle%2C+105+Pike+St%2C+Seattle%2C+WA+98101+%EB%AF%B8%EA%B5%AD!3m2!1d47.608866!2d-122.33955789999999!5e0!3m2!1sko!2skr!4v1531751808171" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+
+  가기 전에 교통 패스 구매하는게 좋을 듯
+
+
+- [시애틀 그린톨토이즈에서 밴쿠버행 버스정류장까지 루트](https://goo.gl/maps/FyBKm7Mya2L2)
+  20분정도 걸려서 걸어갈 수 있음
 - ​
 
 
-- [시애틀 교통패스](https://www.visitseattle.kr/%EC%A7%80%EB%8F%84-%EC%97%AC%ED%96%89-%EC%95%88%EB%82%B4%EC%84%9C/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%9D%B4%EB%8F%99-%EC%88%98%EB%8B%A8/)
 - 카페
 - 도시 구경
 
 ###벤쿠버
 
+- [정류장에서 C&NBackpackers 숙소까지 루트](https://goo.gl/maps/bmpTB6Erc1U2)
+  거의 바로 앞임
+- [밴쿠버 다운타운에서 밴쿠버 국제공항까지 루트](https://goo.gl/maps/pSHc3WTBbe62)
+  [공항이용 참고사항](http://blog.naver.com/PostView.nhn?blogId=donwha88&logNo=220765650741)
+  1시간 이상걸려서 넉넉하게 잡고 가기
+  지하철 하루 패스같은거 끊어서 사용하면 좋을듯
+- ​
 - 도시 구경
+- 자전거 타기
 
 ### 샌프란시스코
 
+- [샌프란 교통 설명](https://m.blog.naver.com/PostView.nhn?blogId=awayout2&logNo=220744898525&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+  그냥 매일 데일리패스포트 사는게 좋을듯, 편의점 및 지하철역에서 쉽게 구매 가능
+- [국제공항에서 HI샌프란시스코까지 루트](https://goo.gl/maps/V5B7KfydMGL2)
+  지하철
+- [숙소에서 오클랜드 버스정류장까지 루트](https://goo.gl/maps/XkkhZWiY2CU2)
+  지하철
+- ​
 - 금문교
-- AT&T 경기장, 유니폼
+- AT&T 경기장, 유니폼 구경 및 충동구매
 - 거리
 - 도시구경
 - 재즈 클럽 바
+- 베이커비치에서 서쪽에서 동쪽으로 훑으면서 관광지 돌아댕기긱
+- 놉 힐, 알라모 스퀘어, 페인티드 레이디스
+- 유니언 스퀘어
+- 샌프란 많이 보고 시간 되면 오클랜드 가서 오라클 스타디움이나 잭런던스퀘어 등등
 
 ### LA
 
+- [LA도착한 정류장에서 첫번째 숙소까지 루트](https://goo.gl/maps/mjBQuyDGtqP2)
+  신기한 루트
+- [첫번째 숙소에서 두번째 숙소](https://goo.gl/maps/aSjZJjmaZhq)
+  걸어감
+- [두번째 숙소에서 다져스 스타디움, 다져스 스타디움에서 숙소까지](https://goo.gl/maps/Q4rBGExUQG82)
+  [웬만하면 무료 셔틀 이용하기](http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=YIMAN70&cid=958028&fod_no=4)
+- [두번째 숙소에서 라스베가스행 정류장까지 루트](https://goo.gl/maps/kN3FZVvtN1P2)
+  1시간 이상걸려서 넉넉하게 잡고 가기
 - 도시구경
 - 할리우드
 - 거리
-  - 멜로즈 애비뉴, paul smith 핑크스팟, apc 매장 등
+  - 멜로즈 애비뉴, paul smith 핑크스팟, apc 매장 등 충동구매
   - 카운티 미술관
   - 베벌리힐즈
 - 류현진 야구 경기, 유니폼
@@ -148,15 +181,25 @@ LA(4,5,6)2박3일 : US$230.91 / 2 = US$116
 
 ### 라스베가스
 
+- [도착해서 정류장에서 플라밍고 호텔까지](https://goo.gl/maps/hRGTNQ8pdu12)
+- [플라밍고에서 MGM호텔까지, MGM호텔에서 캠핑 투어 출발](https://goo.gl/maps/6CicFUYEnmK2)
+- [후터스 카지노 호텔 지도, 후터스 카지노 호텔까지는 데려다줌](https://goo.gl/maps/cDWrPNKAXGA2)
+- [후터스 카지노 호텔에서 라스베가스 맥케런 공항까지 루트](https://goo.gl/maps/qP5FkZxcUVR2)
 - 그랜드캐년 2박3일 투어
 - 라스베가스 도시 하루 정도 구경
+- 호텔에서 놀기
 
 ### 뉴욕
 
+- [John.F.Kennedy 국제공항에서 뉴욕HI호스텔까지 루트](https://goo.gl/maps/MwhYYrbmka52)
+  제일 오래 걸림
+- [뉴욕HI호스텔에서 John.F.Kennedy 국제공항까지 루트](https://goo.gl/maps/qcwttzEyR2m)
+  호스텔에 공항까지 셔틀 여부 물어보기, 멀어서 돈내고 버스타고 가는게 좋을듯
 - 맨해튼
 - 브룩클린
 - 도시구경
 - 루프탑 카페 혹은 바
+- 뉴욕 애플스토어
 - 재즈 클럽 바
   - http://naver.me/GmCnUWRj
 - 나이키 매장, 운동화 매장
