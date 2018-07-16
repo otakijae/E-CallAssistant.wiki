@@ -112,6 +112,11 @@ LA(4,5,6)2박3일 : US$230.91 / 2 = US$116
 
 ### 시애틀
 
+- [워싱턴대학교에서 시애틀 그린톨토이즈까지 교통](https://goo.gl/maps/hjVtSASdMBn)
+  <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2787.5194228878604!2d-122.33764624296046!3d47.611742838955074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x549014f3b0a9dd63%3A0xdd3d4e8c4aff9f59!2sUniversity+of+Washington+Housing+%26+Food+Services%2C+Terry+Hall%2C+1035+NE+Campus+Pkwy%2C+Seattle%2C+WA+98105+%EB%AF%B8%EA%B5%AD!3m2!1d47.6556967!2d-122.3169961!4m5!1s0x54906ab2561e564b%3A0x12bc814dc283a1ab!2sGreen+Tortoise+Hostel+Seattle%2C+105+Pike+St%2C+Seattle%2C+WA+98101+%EB%AF%B8%EA%B5%AD!3m2!1d47.608866!2d-122.33955789999999!5e0!3m2!1sko!2skr!4v1531751808171" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+- ​
+
+
 - [시애틀 교통패스](https://www.visitseattle.kr/%EC%A7%80%EB%8F%84-%EC%97%AC%ED%96%89-%EC%95%88%EB%82%B4%EC%84%9C/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%9D%B4%EB%8F%99-%EC%88%98%EB%8B%A8/)
 - 카페
 - 도시 구경
